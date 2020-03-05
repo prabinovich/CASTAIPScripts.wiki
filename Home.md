@@ -1,4 +1,4 @@
-# DownloadAnalysisResults Script
+# DownloadAnalysisResults.py Script
 
 ## Description
 The script is used to retrieve analysis results information using CAST AIP dashboard RestAPI. The information is saved into a single .CSV file that will have the following format:
