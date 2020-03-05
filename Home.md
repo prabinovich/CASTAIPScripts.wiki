@@ -21,4 +21,6 @@ To run the utility, provide the following parameters:<p>
 * --connection - URL to RestAPI dashboard services (ex. http://myserver.domain.com:8080/CASTDashboard/rest)
 * --username - username that you use to connect to CAST AIP dashboard
 * --password - password for the provided username
-* --filepath - Path and name of CSV file where script results will be stored
+* --filepath - Path and name of CSV file where script results will be stored (if running on Windows, use forward slashes instead of backslashes)
+
+Ex: python DownloadAnalysisResults.py -c http://localhost:8080/CAST-Health-Engineering-1132/rest -u cast -p cast -f c:/temp/AIPResults.csv
